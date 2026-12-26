@@ -130,10 +130,8 @@ The rules are:
 2. **Park A on D.** Drop B into the bottom corridor, push C into the upper-right hallway, and push A straight up onto D.
 
    ```text
-   aaaaa swwaassdsdddwsaaww
+   aaaaaswwaassdsdddwsaaww
    ```
-
-   Enter the sequence without the space: `aaaaaswwaassdsdddwsaaww`.
 
 3. **Slide D to J and park B on F.** Push D one tile right onto J, then bring B across the bottom and up through the middle gap onto F.
 
